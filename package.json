@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@ffmpeg/ffmpeg": "0.13.0",
-    "@ffmpeg/util": "0.12.2",
+    "@ffmpeg/util": "0.13.0",
     "@tailwindcss/postcss": "4.3.5",
     "postcss": "8.5.35",
     "react": "19.3.1",
